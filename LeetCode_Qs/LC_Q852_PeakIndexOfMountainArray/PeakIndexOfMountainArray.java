@@ -14,10 +14,17 @@ public class PeakIndexOfMountainArray {
             int mid = start + (end - start) / 2;
 
             if (arr[mid] >= arr[mid + 1]) {
+                // Here you are in descending part means right side
+                // Store the main potential value
                 ans = mid;
-                // Move left
+                // Now we are in right side means descending 
+                // We Have to find the top value but in descending part we can not find the top value
+                // That's why Move left to find top value in the Ascending order 
                 end = mid - 1;
             } else {
+                // arr[mid] > arr[mid+1]
+                //Now we are in Ascending Part means left side
+                // So mive in to Right Oart 
                 start = mid + 1;
             }
         }
