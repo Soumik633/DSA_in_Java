@@ -20,7 +20,7 @@ public class PascalsTriangle {
                     res = res * (i - k) / (k + 1);
                 }
 
-                row.add((int) res);
+                row.add((int) res) ;
             }
 
             ans.add(row);
